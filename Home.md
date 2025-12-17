@@ -3,6 +3,6 @@
 Stuff like roadmaps and detailed code explanations down below
 
 ***
-[Explanations](url)
-[Indev releases](url)
-[repo roadmap](url)
+* [Explanations](url)
+* [Indev releases](url)
+* [repo roadmap](url)
